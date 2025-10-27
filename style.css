@@ -1,0 +1,57 @@
+header{
+    position: absolute;
+    height: 200px;
+    width: 1300px;
+    background-image: url(9f967753d052aa61316e68cd6c73e336.jpg);
+}
+h1{
+    color: rgb(189, 85, 118);
+    text-align: center;
+    margin-top: 75px;
+    font-size: 50px;
+    text-shadow: none;
+    text-decoration-style: double;
+}
+section{
+    position: absolute;top: 200px;
+    width: 1300px;
+    height: 500px;
+    background-color: rgb(241,234, 225);
+}
+article{
+    height: 450px;width: 1000px;margin-top: 20px;
+    float: left;
+}
+form{
+    font-size: larger;
+    #texte{width: 600px;height: 450px;float: left;margin-top: 80px;font-weight: bold;}
+}
+aside{
+    float: left;width: 200px;height: 400px;margin-top: 100px;margin-left: 50px;
+}
+#lien{
+    width: 1000px;height: 40px;top: 450px;text-align: right;font-size: larger;
+}
+footer{
+    position: absolute;
+    top: 700px;
+    height: 50px;
+    width: 1300px;
+    background-color: rgb(202, 177, 226);
+}
+nav{
+    float: left;height: 500px;width: 300px;background-color: cornflowerblue;
+    border-radius: 0 50% 50% 0;}
+ul{
+    position: absolute;margin-top: 120px;
+}
+ul a{text-decoration: none;font-style: oblique;font-size: xx-large;}
+li{list-style: none;padding-bottom: 50px;}
+footer p{
+    font-weight: bold;font-style: oblique;background-color: darkcyan;font-size: larger;
+    animation: anim 10s ease 0.5s infinite alternate;
+}
+@keyframes anim{
+    from{left: 10px;}
+    to{margin-left: 1200px;}
+}

@@ -1,0 +1,17 @@
+header{
+    text-align: center;
+    background-image: url(b52e07150bbbaa78b26bdb683a36bd99.jpg);
+    height: 80px;
+    width: 2000px;
+    list-style: none;
+}
+body{
+    background-color: rgb(235, 160, 185);
+}
+footer p{
+    font-weight: bold;font-style: oblique;background-color: rgb(209, 184, 198);font-size: larger;
+    animation: anim 10s ease 0.5s infinite alternate;}
+    @keyframes anim{
+    from{left: 10px;}
+    to{margin-left: 1200px;}
+}
